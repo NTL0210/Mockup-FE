@@ -1,0 +1,1 @@
+import{j as e}from"./index-C_fbtWGp.js";function i({children:r,mark:s=!1}){return e.jsxs("i",{className:"inkWord",children:[r,s&&e.jsx("svg",{viewBox:"0 0 220 15",preserveAspectRatio:"none","aria-hidden":"true",children:e.jsx("path",{pathLength:"1",d:"M2 13 Q73 -2 215 6 Q216 7 212 7 L153 13"})})]})}export{i as S};
