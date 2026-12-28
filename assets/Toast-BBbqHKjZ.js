@@ -1,0 +1,1 @@
+import{a as n,j as o}from"./index-C-y4z-SP.js";import{C as e}from"./check-zZxLwQhH.js";function i(){const s=n(t=>t.toast),a=n(t=>t.undo);return s?o.jsxs("div",{className:"toast",role:"status",children:[o.jsx(e,{size:18}),s,a&&o.jsx("button",{className:"underline",onClick:a,children:"Hoàn tác"})]},s):null}export{i as default};
